@@ -1,0 +1,42 @@
+# Dependencies
+node_modules
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist
+build
+.next
+out
+.output
+.vercel
+.netlify
+
+# Cache
+.cache
+.parcel-cache
+.vite
+.turbo
+
+# Logs
+*.log
+logs
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Git
+.git
+
+# Generated files
+*.min.js
+*.min.css
+
+# Patches
+patches
+
+# Public assets
+public
