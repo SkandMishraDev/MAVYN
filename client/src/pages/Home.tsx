@@ -64,7 +64,7 @@ export default function Home() {
         <div className="container relative z-10">
           <div className="max-w-4xl mx-auto text-center">
             <h1 className="text-5xl md:text-7xl font-serif font-bold mb-6 text-white leading-tight">
-              Empowering your vision, with our innovation
+              Empowering your vision, with our Innovation
             </h1>
             <p className="text-lg md:text-xl text-white/90 mb-10 max-w-3xl mx-auto">
               Integrated advisory, digital, and delivery solutions for banks and

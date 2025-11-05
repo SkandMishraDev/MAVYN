@@ -223,11 +223,11 @@ export default function Insights() {
                   operational reality.
                 </p>
               </div>
-
+{/*animationn change*/}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 {deliveryMethods.map((method, index) => (
                   <AnimatedSection key={index} delay={index * 100}>
-                    <div className="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                    <div className= "bg-white rounded-2xl p-6 shadow-md border border-gray-200 hover:shadow-2xl hover:border-blue-300 transition-all duration-300 transform hover:-translate-y-2 hover:scale-105 flex flex-col h-full w-full cursor-pointer">
                       <div className="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center mb-6">
                         <IconPlaceholder
                           name={method.icon as any}
